@@ -1,4 +1,4 @@
-## Integrantes del equipo
+# Integrantes del equipo
 |Nombre               |Rol                  |Correo                       |
 |---------------------|---------------------|-----------------------------|
 |Carlos Gerardo Zerpa Urdaneta | Product Owner | c.zerpa@uniandes.edu.co|
