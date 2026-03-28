@@ -3,3 +3,6 @@
 ### [Sprint 2](sprint-2)
 
 ### [Sprint 3](sprint-3)
+
+### [Weekly Meeting](weekly-meeting)
+
