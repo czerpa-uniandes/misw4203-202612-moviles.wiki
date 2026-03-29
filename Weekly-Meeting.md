@@ -1,1 +1,1 @@
-This will contain the information for the weekly meeting. 
+### La reunion semanal se llevara a cabo los jueves de cada semana a partir de las 7pm según la disponibilidad de los miembros del equipo.
