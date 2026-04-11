@@ -1,1 +1,10 @@
-This will contain the product backlog
+| ID | Titulo | Descripción | Puntos |
+|-----------|-----------|-----------|-----------|
+|  HU01 |   |   |   |
+|  HU02 |   |   |   |
+|  HU02 |   |   |   |
+|  HU02 |   |   |   |
+|  HU02 |   |   |   |
+|  HU02 |   |   |   |
+|  HU02 |   |   |   |
+|  HU02 |   |   |   |
