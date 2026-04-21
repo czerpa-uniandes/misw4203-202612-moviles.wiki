@@ -4,7 +4,7 @@
 * [Product Backlog](product-backlog)
 * [Weekly Meeting](weekly-meeting)
 
-## Sprints
+## Planeación Ágil
 
 ### Sprint 1
 
