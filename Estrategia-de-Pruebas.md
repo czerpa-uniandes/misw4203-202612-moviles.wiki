@@ -54,3 +54,17 @@ Esta estrategia cubre las historias seleccionadas en la iteración 1, la navegac
 | MockWebServer o fakes de repositorio | Aislamiento del backend en pruebas de integración y escenarios determinísticos.                                                                | Integración              |
 | Gradle + AndroidJUnitRunner          | Ejecución automatizada en CI local o GitHub Actions.                                                                                           | Todos                    |
 
+## Decisión técnica: Compose Testing como base de UI
+
+La automatización de interfaz se implementará principalmente con Compose Testing porque la aplicación está construida con Jetpack Compose. Esto ofrece selectores más estables sobre nodos semánticos, reduce fragilidad frente a cambios visuales y simplifica la validación de estados, textos, clics y navegación. Espresso se mantendrá como complemento de la infraestructura de instrumentación y no como framework principal de interacción.
+
+```
+@get:Rule  
+val composeTestRule = createAndroidComposeRule<MainActivity>()  
+
+@Test  
+fun hu01_muestraListadoDeAlbumes() {  
+    composeTestRule.onNodeWithTag("albums_list").assertIsDisplayed()  
+    composeTestRule.onNodeWithText("Álbumes").assertExists()  
+}
+```
