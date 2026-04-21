@@ -40,3 +40,17 @@ La aplicación implementa MVVM, Repository y Service Adapter. Para pruebas, esto
 |O4|Automatizar con Compose Testing el flujo de asociación de tracks a un álbum, verificando persistencia visual en el detalle y ausencia de cierres inesperados durante la ejecución.|
 |O5|Ejecutar regresión de compatibilidad en Android API 24, 30 y 34, reportando evidencias, métricas y defectos en el repositorio; cada error encontrado deberá registrarse como issue.|
 
+## Alcance y no alcance
+
+Esta estrategia cubre las historias seleccionadas en la iteración 1, la navegación principal asociada y la integración con la API remota o sus dobles de prueba. No incluye pruebas de rendimiento a gran escala, pruebas de seguridad ofensiva, automatización de iOS ni validación de módulos que no forman parte del alcance actual como collectors u otros catálogos no priorizados.
+
+## Herramientas
+
+| **Herramienta**                      | **Uso**                                                                                                                                        | **Nivel**                |
+| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ |
+| JUnit 4                              | Pruebas unitarias de ViewModel, mapeos y validaciones.                                                                                         | Unidad                   |
+| Compose UI Testing                   | Interacción y validación de UI Compose mediante Android Instrumentation.                                                                       | Sistema / E2E            |
+| Espresso Core                        | Soporte de interoperabilidad con Android Instrumentation; uso puntual cuando exista integración con vistas no-Compose o validación de Intents. | Sistema / Integración UI |
+| MockWebServer o fakes de repositorio | Aislamiento del backend en pruebas de integración y escenarios determinísticos.                                                                | Integración              |
+| Gradle + AndroidJUnitRunner          | Ejecución automatizada en CI local o GitHub Actions.                                                                                           | Todos                    |
+
