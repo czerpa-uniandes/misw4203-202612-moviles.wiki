@@ -1,6 +1,11 @@
-### [Inception](inception)
+## General
 
-### [Product Backlog](product-backlog)
+* [Inception](inception)
+* [Product Backlog](product-backlog)
+* [Weekly Meeting](weekly-meeting)
+* [Prototipo UI/UX](https://stitch.withgoogle.com/preview/15927412771095701021?node-id=5ecf4f5da07944e595042d1ac85547ef)
+* [Diseño Arquitectónico del Sistema](https://github.com/czerpa-uniandes/misw4203-202612-moviles/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-del-Sistema)
+## Sprints
 
 ### Sprint 1
 
@@ -12,8 +17,4 @@
 
 ### Sprint 3
 
-### [Weekly Meeting](weekly-meeting)
 
-### [Prototipo UI/UX](https://stitch.withgoogle.com/preview/15927412771095701021?node-id=5ecf4f5da07944e595042d1ac85547ef)
-
-### [Diseño Arquitectónico del Sistema](https://github.com/czerpa-uniandes/misw4203-202612-moviles/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-del-Sistema)
