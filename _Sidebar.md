@@ -9,8 +9,8 @@
 ### Sprint 1
 
 * [Weekly Semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQD6_gROsHjnR7pqmDvVJ_4JAbgo1e0cWc_7eDlqq5r_vbo)
-
 * [Weekly Semana 2](https://uniandes-my.sharepoint.com/:w:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQAsrvWd446WTJ9j9S8XbI4EAb8xe7yjQ0gPL62uHCwFX1E?e=Dfzanz)
+* [Estrategia de Pruebas](strategia-de-pruebas)
 
 ### Sprint 2
 
