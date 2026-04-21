@@ -18,5 +18,25 @@ La aplicación implementa MVVM, Repository y Service Adapter. Para pruebas, esto
 
 | Presentación | Pantallas Compose, navegación y manejo de eventos de usuario |
 |--|--|
-|||
+|Lógica de presentación|AlbumViewModel y ArtistViewModel; exponen estados y orquestan casos de uso.|
+|Acceso a datos | AlbumRepository, ArtistRepository, VinilosServiceAdapter.|
+|Infraestructura|RetrofitProvider y VinilosApiService para consumo HTTP.|
+
+## Restricciones y supuestos
+
+* La configuración actual del proyecto declara minSdk = 24. Por tanto, la compatibilidad verificable hoy inicia en Android 7.0 (API 24).
+* Si se desea cumplir literalmente un criterio de compatibilidad “desde Android L”, deberá evaluarse una reducción de minSdk y ejecutarse una regresión completa antes del cierre de la iteración.
+* La automatización UI se ejecutará en emuladores Android API 24, 30 y 34 y, al menos, un dispositivo físico disponible para validación final.
+
+## Contexto de la estrategia de pruebas
+
+### Objetivos SMART
+
+|ID|Objetivo|
+|--|--|
+|O1|Validar con pruebas automatizadas unitarias e integración la carga del catálogo de álbumes y del detalle de álbum, alcanzando al menos 90 % de ejecución exitosa antes del cierre de la iteración.|
+|O2|Validar el listado de artistas y la búsqueda local de artistas con pruebas automatizadas de ViewModel y UI, garantizando cero defectos bloqueantes en los flujos principales de consulta.|
+|O3|Automatizar con Compose Testing el flujo de creación de álbum, cubriendo campos obligatorios, feedback de éxito y navegación, con al menos 1 escenario feliz y 2 escenarios negativos.|
+|O4|Automatizar con Compose Testing el flujo de asociación de tracks a un álbum, verificando persistencia visual en el detalle y ausencia de cierres inesperados durante la ejecución.|
+|O5|Ejecutar regresión de compatibilidad en Android API 24, 30 y 34, reportando evidencias, métricas y defectos en el repositorio; cada error encontrado deberá registrarse como issue.|
 
