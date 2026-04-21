@@ -3,9 +3,12 @@
 ### [Product Backlog](product-backlog)
 
 ### Sprint 1
-#### [Weekly Semana 1](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgDPuqZbn6DnRr2HHfKXg-LTAZPA-BJ5JjAdeM7Rg-2powY?e=z909l9)
 
-#### [Weekly Semana 2](https://uniandes-my.sharepoint.com/:w:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQAsrvWd446WTJ9j9S8XbI4EAb8xe7yjQ0gPL62uHCwFX1E?e=Dfzanz)
+***
+
+* [Weekly Semana 1](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgDPuqZbn6DnRr2HHfKXg-LTAZPA-BJ5JjAdeM7Rg-2powY?e=z909l9)
+
+* [Weekly Semana 2](https://uniandes-my.sharepoint.com/:w:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQAsrvWd446WTJ9j9S8XbI4EAb8xe7yjQ0gPL62uHCwFX1E?e=Dfzanz)
 
 ### Sprint 2
 
