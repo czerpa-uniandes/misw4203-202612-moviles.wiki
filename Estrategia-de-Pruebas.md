@@ -68,3 +68,31 @@ fun hu01_muestraListadoDeAlbumes() {
     composeTestRule.onNodeWithText("Álbumes").assertExists()  
 }
 ```
+
+Se recomienda agregar test tags y content descriptions estables a los elementos críticos de UI.
+
+| **Elemento**               | **Tag sugerido**         |
+| -------------------------- | ------------------------ |
+| Lista de álbumes           | albums_list              |
+| Botón crear álbum          | create_album_button      |
+| Campo título álbum         | album_title_input        |
+| Campo descripción álbum    | album_description_input  |
+| Campo fecha de lanzamiento | album_release_date_input |
+| Botón guardar álbum        | save_album_button        |
+| Botón agregar track        | add_track_button         |
+| Campo nombre del track     | track_name_input         |
+| Campo duración del track   | track_duration_input     |
+| Listado de artistas        | artists_list             |
+
+
+## TNT de pruebas
+
+La estrategia sigue una pirámide de pruebas: base unitaria, nivel medio de integración y una capa superior acotada de pruebas E2E. El objetivo es cubrir los flujos de negocio con buen costo de mantenimiento y evidencia suficiente para la rúbrica.
+
+| **Nivel**   | **Tipo**                | **Técnica**                                         | **Cobertura / objetivo**                                                                               |
+| ----------- | ----------------------- | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Unidad      | Funcional / caja blanca | JUnit sobre ViewModel y funciones utilitarias       | HU01, HU02 y HU03: carga de estados, manejo de errores, filtros y normalización.                       |
+| Integración | Funcional / caja gris   | Repository + Service Adapter con dobles de servicio | HU01, HU02, HU07 y HU08: transformación de respuestas, éxito/error HTTP, contratos de entrada.         |
+| Sistema     | Funcional / caja negra  | Compose UI Testing                                  | HU01 a HU08: navegación, render de pantallas, formularios, feedback al usuario y persistencia visible. |
+| Aceptación  | Regresión funcional     | Ejecución manual guiada + checklist                 | Confirmación final de historias seleccionadas en API 24, 30 y 34.                                      |
+| Sistema     | No funcional básica     | Smoke de estabilidad y rotación simple              | Verificar que no existan crashes, ANR ni pantallas en blanco en flujos críticos.                       |
