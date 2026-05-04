@@ -12,10 +12,11 @@
 * [Weekly Semana 1](https://uniandes-my.sharepoint.com/:w:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQAsrvWd446WTJ9j9S8XbI4EAb8xe7yjQ0gPL62uHCwFX1E?e=Dfzanz)
 * [Weekly Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQA0sENaeSNLQ7CKtI3VYlPaAQ5ktS7N93R8HaHiUa1fEo8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kOypco)
 * [Estrategia de Pruebas](estrategia-de-pruebas)
+* [Retrospectiva](https://miro.com/app/board/uXjVHb2isG4=/?share_link_id=173889376764)
 
 ### Sprint 2
 
-* [Weekly Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQA4S1penLH-QZQhHGSLQEBlAVdcCcJo0OekSM0TlI75tDQ)
+* [Weekly Semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQA4S1penLH-QZQhHGSLQEBlAVdcCcJo0OekSM0TlI75tDQ)
 
 ### Sprint 3
 
