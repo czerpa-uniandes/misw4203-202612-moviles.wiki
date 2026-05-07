@@ -1,0 +1,174 @@
+# Estrategia de Pruebas – Sprint 2
+
+La estrategia prioriza pruebas unitarias, de integración y E2E sobre las historias HU04, HU05, HU07, HU09, HU13 y HU15. La automatización de interfaz se implementará con Compose Testing sobre Android Instrumentation, complementada con Espresso únicamente cuando se requiera interoperabilidad con vistas no-Compose o validación de Intents.
+
+## Aplicación bajo pruebas
+
+VinilosApp es una aplicación Android nativa orientada a la consulta de álbumes, artistas y coleccionistas, así como a la creación de álbumes, comentarios y asociaciones entre entidades. La aplicación consume una API REST de Vinilos y utiliza Jetpack Compose para la capa de interfaz.
+
+## Funcionalidades cubiertas en la iteración 2 
+
+* HU04 – Consultar la información detallada de un artista. 
+* HU05 – Consultar el listado de coleccionistas.
+* HU07 – Crear álbum.
+* HU09 – Comentar un álbum.
+* HU13 – Crear premios.
+* HU15 – Agregar un álbum a un artista.
+
+## Arquitectura relevante para pruebas
+
+La aplicación implementa MVVM, Repository y Service Adapter. Para pruebas, esto permite separar la validación en tres niveles: ViewModel y lógica de negocio (unidad), repositorios/adaptadores de servicio (integración) y flujos de usuario sobre UI Compose (sistema/E2E).
+
+| Presentación | Pantallas Compose, navegación y manejo de eventos de usuario |
+|--|--|
+|Lógica de presentación|AlbumViewModel, ArtistViewModel, CollectorViewModel y PrizeViewModel; exponen estados y orquestan casos de uso.|
+|Acceso a datos | AlbumRepository, ArtistRepository, CollectorRepository, PrizeRepository, VinilosServiceAdapter.|
+|Infraestructura|RetrofitProvider y VinilosApiService para consumo HTTP.|
+
+## Restricciones y supuestos
+
+* La configuración actual del proyecto declara minSdk = 24. Por tanto, la compatibilidad verificable inicia en Android 7.0 (API 24).
+* La automatización UI se ejecutará en emuladores Android API 24, 30 y 34 y al menos un dispositivo físico.
+* Se utilizarán datos reales de la API o dobles de prueba según el nivel de prueba.
+
+## Contexto de la estrategia de pruebas
+
+### Objetivos SMART
+
+|ID|Objetivo|
+|--|--|
+|O1|Validar con pruebas automatizadas unitarias e integración el detalle de artista y listado de coleccionistas, alcanzando al menos 90% de ejecución exitosa.|
+|O2|Automatizar con Compose Testing los flujos de creación de álbum y comentarios, incluyendo escenarios positivos y negativos.|
+|O3|Validar la creación de premios y la asociación de álbumes a artistas mediante pruebas de integración y UI.|
+|O4|Ejecutar regresión sobre las pruebas acumuladas (102 pruebas) garantizando estabilidad.|
+|O5|Publicar resultados, métricas y evidencias en el repositorio.|
+
+## Alcance y no alcance
+
+Esta estrategia cubre las historias HU04, HU05, HU07, HU09, HU13 y HU15, así como la navegación principal asociada y la integración con la API. No incluye pruebas de rendimiento, seguridad ofensiva ni plataformas distintas a Android.
+
+## Herramientas
+
+| **Herramienta**                      | **Uso**                                                                                                                                        | **Nivel**                |
+| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ |
+| JUnit 4                              | Pruebas unitarias de ViewModel, mapeos y validaciones.                                                                                         | Unidad                   |
+| Compose UI Testing                   | Interacción y validación de UI Compose mediante Android Instrumentation.                                                                       | Sistema / E2E            |
+| Espresso Core                        | Soporte de interoperabilidad con Android Instrumentation; uso puntual cuando exista integración con vistas no-Compose o validación de Intents. | Sistema / Integración UI |
+| MockWebServer o fakes de repositorio | Aislamiento del backend en pruebas de integración y escenarios determinísticos.                                                                | Integración              |
+| Gradle + AndroidJUnitRunner          | Ejecución automatizada en CI local o GitHub Actions.                                                                                           | Todos                    |
+
+## Decisión técnica: Compose Testing como base de UI
+
+La automatización de interfaz se implementará principalmente con Compose Testing porque la aplicación está construida con Jetpack Compose. Esto ofrece selectores más estables sobre nodos semánticos, reduce fragilidad frente a cambios visuales y simplifica la validación de estados, textos, clics y navegación. Espresso se mantendrá como complemento de la infraestructura de instrumentación y no como framework principal de interacción.
+
+```kotlin
+@get:Rule
+val composeTestRule = createAndroidComposeRule<MainActivity>()
+
+@Test
+fun hu04_muestraDetalleDeArtista() {
+    composeTestRule.onNodeWithTag("artist_detail").assertIsDisplayed()
+}
+```
+
+Se recomienda el uso de test tags:
+
+| Elemento | Tag sugerido |
+|--|--|
+| Detalle artista | artist_detail |
+| Lista coleccionistas | collectors_list |
+| Botón crear álbum | create_album_button |
+| Campo comentario | comment_input |
+| Botón guardar | save_button |
+| Premio | prize_form |
+
+## TNT de pruebas
+
+La estrategia sigue una pirámide de pruebas: base unitaria, nivel medio de integración y una capa superior acotada de pruebas E2E. El objetivo es cubrir los flujos de negocio con buen costo de mantenimiento y evidencia suficiente para la rúbrica.
+
+| Nivel | Tipo | Técnica | Cobertura |
+|--|--|--|--|
+| Unidad | Caja blanca | JUnit | ViewModels y lógica |
+| Integración | Caja gris | Repository + fakes | API |
+| Sistema | Caja negra | Compose Testing | Flujos E2E |
+| Aceptación | Manual | Checklist | Validación final |
+
+## Cobertura por historia de usuario
+
+| HU | Descripción | Pruebas automatizadas | Resultado esperado |
+|--|--|--|--|
+| HU04 | Detalle artista | Unidad + UI | Información correcta |
+| HU05 | Coleccionistas | Unidad + UI | Listado visible |
+| HU07 | Crear álbum | Integración + UI | Creación exitosa |
+| HU09 | Comentar álbum | Integración + UI | Comentario visible |
+| HU13 | Crear premios | Integración + UI | Premio creado |
+| HU15 | Asociar álbum | Integración + UI | Asociación reflejada |
+
+## Escenarios E2E mínimos requeridos
+
+| ID | Historia | Escenario | Automatización |
+|--|--|--|--|
+| E2E-01 | HU04 | Ver detalle artista | Compose Testing |
+| E2E-02 | HU05 | Ver listado coleccionistas | Compose Testing |
+| E2E-03 | HU07 | Crear álbum válido | Compose Testing |
+| E2E-04 | HU07 | Validar campos obligatorios | Compose Testing |
+| E2E-05 | HU09 | Crear comentario | Compose Testing |
+| E2E-06 | HU13 | Crear premio | Compose Testing |
+| E2E-07 | HU15 | Asociar álbum | Compose Testing |
+
+## Ambientes
+
+| **Ambiente**       | **Propósito**                    | **Configuración**                                               |
+| ------------------ | -------------------------------- | --------------------------------------------------------------- |
+| Local dev          | Desarrollo y depuración rápida   | Emulador Android API 34, backend real o fake local.             |
+| QA estable         | Ejecución repetible de regresión | API controlada, datos conocidos y limpieza entre ejecuciones.   |
+| Dispositivo físico | Validación final de smoke test   | Un equipo Android disponible con build debug/release candidate. |
+
+### Matriz mínima de compatibilidad
+
+| **API Android** | **Tipo de ejecución**        | **Objetivo**                                                   |
+| --------------- | ---------------------------- | -------------------------------------------------------------- |
+| 24              | Smoke + E2E críticos         | Línea base de compatibilidad actualmente soportada por minSdk. |
+| 30              | Regresión funcional          | Cobertura intermedia de comportamiento y navegación.           |
+| 34              | Regresión funcional completa | Plataforma principal de validación para iteración 1.           |
+
+### Datos de prueba
+
+- Dataset A: artistas existentes suministrados por la API para HU04.
+- Dataset B: coleccionistas para HU05.
+- Dataset C: álbum válido para HU07.
+- Dataset D: comentarios válidos para HU09.
+- Dataset E: premios válidos para HU13.
+- Dataset F: asociación válida álbum-artista para HU15.
+- Dataset G: entradas inválidas para validaciones negativas.
+
+### Criterios de entrada
+
+- Build compilando sin errores en el branch Main.
+- API accesible o simulada.
+- UI con test tags.
+- Historias implementadas funcionalmente.
+
+### Criterios de salida
+
+- 100 % de las historias seleccionadas con al menos un caso de prueba automatizado.
+- Ejecución exitosa de la suite E2E crítica en Compose Testing.
+- Cero defectos bloqueantes abiertos al cierre de la iteración.
+- Resultados publicados en el repositorio y defectos reportados como issues.
+
+### Evidencias mínimas a publicar
+
+- Resultados de Gradle test y connectedAndroidTest.
+- Lista de issues encontrados, con severidad, pasos y evidencia.
+
+## Reporte de resultados en el repositorio
+
+| Tipo | Cantidad |
+|--|--:|
+| Unitarias | 79 |
+| E2E | 23 |
+| Total | 102 |
+
+## Conclusión
+
+La estrategia mantiene la base del Sprint 1, ampliando la cobertura hacia nuevas funcionalidades. Se asegura calidad mediante pruebas unitarias, integración y E2E, incorporando la publicación de resultados en el repositorio y cumpliendo los criterios de la rúbrica.
