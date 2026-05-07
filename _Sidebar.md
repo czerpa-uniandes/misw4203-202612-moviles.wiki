@@ -13,6 +13,7 @@
 * [Weekly Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQA0sENaeSNLQ7CKtI3VYlPaAQ5ktS7N93R8HaHiUa1fEo8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kOypco)
 * [Retrospectiva](https://miro.com/app/board/uXjVHb2isG4=/?share_link_id=173889376764)
 * [Estrategia de Pruebas](estrategia-de-pruebas)
+* [Reflexión de la Estimación de la Iteración 1](reflexion-de-la-estimacion-de-la-iteración-1)
 
 ### Sprint 2
 
@@ -20,7 +21,7 @@
 * [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
 * [Estrategia de Pruebas](Estrategia-de-Pruebas-–-Sprint-2)
 * [Perfilamiento de la App](perfilamiento-de-la-app)
-* [Grafica de Velocidad](grafica-de-velocidad)
+* [Gráfica de Velocidad](grafica-de-velocidad)
 
 ### Sprint 3
 
