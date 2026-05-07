@@ -1,4 +1,3 @@
-# Diseño arquitectónico de la aplicación
 
 El diseño arquitectónico de la aplicación móvil se estructuró en capas para separar responsabilidades y facilitar mantenibilidad, pruebas y evolución del sistema. La solución implementa una arquitectura basada en MVVM, complementada con los patrones Repository y Service Adapter, lo que permite desacoplar la interfaz de usuario de la lógica de acceso a datos y de la integración con la API externa.
 
