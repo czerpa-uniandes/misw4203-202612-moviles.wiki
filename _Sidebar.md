@@ -14,6 +14,7 @@
 * [Retrospectiva](https://miro.com/app/board/uXjVHb2isG4=/?share_link_id=173889376764)
 * [Estrategia de Pruebas](estrategia-de-pruebas)
 * [Reflexión de la Estimación de la Iteración 1](Reflexión-de-la-Estimación-de-la-Iteración-1)
+* [Gráfica de Velocidad](grafica-de-velocidad)
 
 ### Sprint 2
 
@@ -21,7 +22,6 @@
 * [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
 * [Perfilamiento de la App](perfilamiento-de-la-app)
 * [Estrategia de Pruebas](Estrategia-de-Pruebas-–-Sprint-2)
-* [Gráfica de Velocidad](grafica-de-velocidad)
 
 ### Sprint 3
 
