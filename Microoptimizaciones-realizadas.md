@@ -1,4 +1,3 @@
-## Microoptimizaciones realizadas
 
 Durante el sprint se aplicaron microoptimizaciones enfocadas en mejorar el desempeño de la aplicación, reducir recomposiciones innecesarias y evitar trabajo pesado en el hilo principal.
 
