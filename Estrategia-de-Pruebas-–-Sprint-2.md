@@ -158,7 +158,7 @@ La estrategia sigue una pirámide de pruebas: base unitaria, nivel medio de inte
 ### Evidencias mínimas a publicar
 
 - Resultados de Gradle test y connectedAndroidTest.
-- Lista de issues encontrados, con severidad, pasos y evidencia.
+- Lista de issues encontrados, con su severidad, pasos y evidencia.
 
 ## Reporte de resultados en el repositorio
 
@@ -174,11 +174,11 @@ Con el fin de evaluar el desempeño de la aplicación móvil, se definió una es
 
 El análisis se realizó tomando como referencia los principales riesgos de desempeño en aplicaciones móviles:
 
-- bloqueos del hilo principal (ANR)
-- ralentización de interfaz gráfica
-- consumo excesivo de memoria
-- llamadas redundantes a servicios remotos
-- renderizado ineficiente de listas e imágenes
+- Bloqueos del hilo principal (ANR)
+- Ralentización de interfaz gráfica
+- Consumo excesivo de memoria
+- Llamadas redundantes a servicios remotos
+- Renderizado ineficiente de listas e imágenes
 
 ### Aspectos evaluados
 
@@ -186,10 +186,10 @@ El análisis se realizó tomando como referencia los principales riesgos de dese
 
 Se evaluó el impacto de:
 
-- búsquedas y filtros dinámicos
-- renderizado de listas
-- navegación entre pantallas
-- operaciones de transformación de datos
+- Búsquedas y filtros dinámicos
+- Renderizado de listas
+- Navegación entre pantallas
+- Operaciones de transformación de datos
 
 Para esto se utilizó CPU Profiler de Android Studio.
 
@@ -201,18 +201,18 @@ Como estrategia de mitigación se movieron operaciones pesadas a `Dispatchers.De
 
 Se analizó el comportamiento de memoria durante:
 
-- navegación continua
-- apertura de pantallas de detalle
-- carga de imágenes
-- scroll sobre listas
+- Navegación continua
+- Apertura de pantallas de detalle
+- Carga de imágenes
+- Scroll sobre listas
 
 Para esto se utilizó Memory Profiler.
 
 Se implementaron optimizaciones como:
 
-- caché en memoria
-- configuración de caché de imágenes con Coil
-- renderizado eficiente mediante LazyColumn
+- Caché en memoria
+- Configuración de caché de imágenes con Coil
+- Renderizado eficiente mediante LazyColumn
 
 ---
 
