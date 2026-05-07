@@ -1,7 +1,7 @@
 
-El diseño arquitectónico de la aplicación móvil se estructuró en capas para separar responsabilidades y facilitar mantenibilidad, pruebas y evolución del sistema. La solución implementa una arquitectura basada en MVVM, complementada con los patrones Repository y Service Adapter, lo que permite desacoplar la interfaz de usuario de la lógica de acceso a datos y de la integración con la API externa.
+El diseño arquitectónico de la aplicación móvil se estructuró en capas para separar responsabilidades y facilitar la mantenibilidad, las pruebas y la evolución del sistema. La solución implementa una arquitectura basada en MVVM, complementada con los patrones Repository y Service Adapter, lo que permite desacoplar la interfaz de usuario de la lógica de acceso a datos y de la integración con la API externa.
 
-La aplicación fue desarrollada utilizando Jetpack Compose como framework de interfaz gráfica, Retrofit para integración HTTP y Kotlin Coroutines para manejo de operaciones asíncronas.
+La aplicación fue desarrollada utilizando Jetpack Compose como framework de interfaz gráfica, Retrofit para la integración de HTTP y Kotlin Coroutines para el manejo de operaciones asíncronas.
 
 Las historias de usuario cubiertas por este diseño son:
 
@@ -40,10 +40,10 @@ La estructura principal del proyecto quedó organizada de la siguiente manera:
 ## Explicación
 
 ### data
-Contiene toda la lógica relacionada con acceso a datos, integración HTTP y modelos.
+Contiene toda la lógica relacionada con el acceso a datos, integración HTTP y modelos.
 
 ### navigation
-Centraliza la definición de rutas y navegación Compose.
+Centraliza la definición de rutas y la navegación Compose.
 
 ### ui/screens
 Contiene las pantallas Compose agrupadas por funcionalidad.
