@@ -1,4 +1,3 @@
-# Estrategia de Pruebas – Sprint 2
 
 La estrategia prioriza pruebas unitarias, de integración y E2E sobre las historias HU04, HU05, HU07, HU09, HU13 y HU15. La automatización de interfaz se implementará con Compose Testing sobre Android Instrumentation, complementada con Espresso únicamente cuando se requiera interoperabilidad con vistas no-Compose o validación de Intents.
 
@@ -168,6 +167,101 @@ La estrategia sigue una pirámide de pruebas: base unitaria, nivel medio de inte
 | Unitarias | 79 |
 | E2E | 23 |
 | Total | 102 |
+
+## Análisis de desempeño
+
+Con el fin de evaluar el desempeño de la aplicación móvil, se definió una estrategia de análisis enfocada en identificar problemas relacionados con CPU, memoria, renderizado de interfaz y operaciones de red.
+
+El análisis se realizó tomando como referencia los principales riesgos de desempeño en aplicaciones móviles:
+
+- bloqueos del hilo principal (ANR)
+- ralentización de interfaz gráfica
+- consumo excesivo de memoria
+- llamadas redundantes a servicios remotos
+- renderizado ineficiente de listas e imágenes
+
+### Aspectos evaluados
+
+#### 1. Uso de CPU
+
+Se evaluó el impacto de:
+
+- búsquedas y filtros dinámicos
+- renderizado de listas
+- navegación entre pantallas
+- operaciones de transformación de datos
+
+Para esto se utilizó CPU Profiler de Android Studio.
+
+Como estrategia de mitigación se movieron operaciones pesadas a `Dispatchers.Default` y operaciones de red a `Dispatchers.IO`.
+
+---
+
+#### 2. Consumo de memoria
+
+Se analizó el comportamiento de memoria durante:
+
+- navegación continua
+- apertura de pantallas de detalle
+- carga de imágenes
+- scroll sobre listas
+
+Para esto se utilizó Memory Profiler.
+
+Se implementaron optimizaciones como:
+
+- caché en memoria
+- configuración de caché de imágenes con Coil
+- renderizado eficiente mediante LazyColumn
+
+---
+
+#### 3. Operaciones de red
+
+Se inspeccionó el comportamiento de llamadas HTTP usando Network Inspector.
+
+Se validó:
+
+- número de llamadas realizadas
+- repetición innecesaria de consultas
+- tiempos de respuesta
+
+Como mitigación se implementó almacenamiento temporal en memoria para reducir llamadas repetidas.
+
+---
+
+#### 4. Fluidez de interfaz gráfica
+
+Se realizaron pruebas de navegación y scroll para validar la estabilidad visual de la aplicación y detectar posibles ralentizaciones.
+
+Se optimizó el renderizado usando:
+
+- LazyColumn
+- keys estables
+- collectAsStateWithLifecycle
+
+---
+
+### Herramientas utilizadas
+
+- Android Studio Profiler
+- CPU Profiler
+- Memory Profiler
+- Network Inspector
+- Logcat
+- Compose UI Test
+
+---
+
+### Resultado esperado
+
+La estrategia busca garantizar que la aplicación:
+
+- no bloquee el hilo principal
+- mantenga navegación fluida
+- controle adecuadamente el consumo de memoria
+- reduzca llamadas redundantes
+- evite ANRs y ralentizaciones de interfaz
 
 ## Conclusión
 
