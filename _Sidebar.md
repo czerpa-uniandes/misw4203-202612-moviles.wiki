@@ -17,7 +17,7 @@
 ### Sprint 2
 
 * [Weekly Semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQA4S1penLH-QZQhHGSLQEBlAVdcCcJo0OekSM0TlI75tDQ)
-* [micro](micro-optimizaciones)
+* [Microoptimizaciones Realizadas](micro-optimizaciones)
 * [Estrategia de Pruebas](estrategia-de-pruebas-s2)
 
 ### Sprint 3
