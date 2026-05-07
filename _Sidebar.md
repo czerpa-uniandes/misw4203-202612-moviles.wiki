@@ -20,6 +20,7 @@
 * [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
 * [Estrategia de Pruebas](Estrategia-de-Pruebas-–-Sprint-2)
 * [Perfilamiento de la App](perfilamiento-de-la-app)
+* [Grafica de Velocidad](grafica-de-velocidad)
 
 ### Sprint 3
 
