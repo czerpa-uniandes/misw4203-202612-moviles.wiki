@@ -1,4 +1,3 @@
-# Reflexión de la estimación - Iteración 1
 
 Durante la primera iteración del proyecto se realizó la estimación de las historias de usuario utilizando una aproximación basada en complejidad técnica, dependencias y esfuerzo esperado de implementación.
 
