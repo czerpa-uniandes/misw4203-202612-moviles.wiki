@@ -18,7 +18,7 @@
 
 * [Weekly Semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQA4S1penLH-QZQhHGSLQEBlAVdcCcJo0OekSM0TlI75tDQ)
 * [Microoptimizaciones Realizadas](micro-optimizaciones)
-* [Estrategia de Pruebas](estrategia-de-pruebas-s2)
+* [Estrategia de Pruebas](Estrategia-de-Pruebas-–-Sprint-2)
 * [Perfilamiento de la App](perfilamiento-de-la-app)
 
 ### Sprint 3
