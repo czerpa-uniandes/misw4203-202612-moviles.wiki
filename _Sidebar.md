@@ -13,6 +13,7 @@
 * [Weekly Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQA0sENaeSNLQ7CKtI3VYlPaAQ5ktS7N93R8HaHiUa1fEo8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kOypco)
 * [Retrospectiva](https://miro.com/app/board/uXjVHb2isG4=/?share_link_id=173889376764)
 * [Estrategia de Pruebas](estrategia-de-pruebas)
+* [Diseño Arquitectónico del Sistema](https://github.com/czerpa-uniandes/misw4203-202612-moviles/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-del-Sistema)
 * [Reflexión de la Estimación de la Iteración 1](Reflexión-de-la-Estimación-de-la-Iteración-1)
 * [Gráfica de Velocidad](grafica-de-velocidad)
 
@@ -23,11 +24,10 @@
 * [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
 * [Perfilamiento de la App](perfilamiento-de-la-app)
 * [Estrategia de Pruebas](Estrategia-de-Pruebas-–-Sprint-2)
+* [Diseño Arquitectónico del Sistema](Diseño-Arquitectónico-del-Sistema-(Sprint-2))
 
 ### Sprint 3
 
-## Diseño del Sistema
-* [Diseño Arquitectónico del Sistema](https://github.com/czerpa-uniandes/misw4203-202612-moviles/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-del-Sistema)
 
 ## Diseño UX/UI
 * [Prototipo UI/UX](https://stitch.withgoogle.com/preview/15927412771095701021?node-id=5ecf4f5da07944e595042d1ac85547ef)
