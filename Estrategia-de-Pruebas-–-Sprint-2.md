@@ -222,9 +222,9 @@ Se inspeccionó el comportamiento de llamadas HTTP usando Network Inspector.
 
 Se validó:
 
-- número de llamadas realizadas
-- repetición innecesaria de consultas
-- tiempos de respuesta
+- Número de llamadas realizadas
+- Repetición innecesaria de consultas
+- Tiempos de respuesta
 
 Como mitigación se implementó almacenamiento temporal en memoria para reducir llamadas repetidas.
 
@@ -237,8 +237,8 @@ Se realizaron pruebas de navegación y scroll para validar la estabilidad visual
 Se optimizó el renderizado usando:
 
 - LazyColumn
-- keys estables
-- collectAsStateWithLifecycle
+- Keys estables
+- CollectAsStateWithLifecycle
 
 ---
 
@@ -257,11 +257,11 @@ Se optimizó el renderizado usando:
 
 La estrategia busca garantizar que la aplicación:
 
-- no bloquee el hilo principal
-- mantenga navegación fluida
-- controle adecuadamente el consumo de memoria
-- reduzca llamadas redundantes
-- evite ANRs y ralentizaciones de interfaz
+- No bloquee el hilo principal
+- Mantenga navegación fluida
+- Controle adecuadamente el consumo de memoria
+- Reduzca llamadas redundantes
+- Evite ANRs y ralentizaciones de interfaz
 
 ## Conclusión
 
