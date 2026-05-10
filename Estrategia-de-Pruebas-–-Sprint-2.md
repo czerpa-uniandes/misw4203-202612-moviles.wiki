@@ -295,7 +295,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (5%) | Consumo estable (~231,5 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
-| Samsung A12 |  |  |  |  |
+| Samsung A12 | Consumo moderado y estable (7%) | Consumo estable (~285 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
 
