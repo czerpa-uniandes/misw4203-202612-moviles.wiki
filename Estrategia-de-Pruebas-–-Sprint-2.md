@@ -252,7 +252,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | Android | RAM | Categoría |
 |---|---|---|---|
-| Dispositivo 1 |  |  |  |
+| Xiaomi Redmi Note 8 | Android 11 (API 30) | 4GB | Gama Media |
 | Dispositivo 2 |  |  |  |
 | Dispositivo 3 |  |  |  |
 
@@ -270,13 +270,13 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo bajo y estable (4%) | Consumo estable (~235 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
 ## Observaciones
 
-- 
+- No se evidenciaron picos críticos de CPU durante el renderizado y navegación del catálogo.
 - 
 
 ---
@@ -293,7 +293,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo bajo y estable (5%) | Consumo estable (~231,5 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
@@ -316,7 +316,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo bajo y estable (5%) | Consumo estable (~231 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
@@ -339,7 +339,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo bajo y estable (10%) | Consumo estable (~240.5 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
@@ -362,7 +362,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo bajo y estable (1%) | Consumo estable (~242.9 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
@@ -385,7 +385,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo bajo y estable (5%) | Consumo estable (~243.5 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
@@ -408,7 +408,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo bajo y estable (2%) | Consumo estable (~199 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
@@ -431,7 +431,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo bajo y estable (2%) | Consumo estable (~203,1 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
@@ -454,7 +454,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo bajo y estable (1%) | Consumo estable (~216,7 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
@@ -477,13 +477,13 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo moderado (26%) | Consumo estable (~204,3 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
 ## Observaciones
 
-- 
+- Se evidencia un alza en el consumo de CPU en la navegación y a la hora de agregar el comentario, aunque no representa una subida crítica 
 - 
 
 ---
@@ -500,7 +500,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo bajo y estable (6%) | Consumo estable (~214,5 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
@@ -523,7 +523,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo bajo y estable (7%) | Consumo estable (~219 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
@@ -546,7 +546,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo bajo y estable (11%) | Consumo estable (~208,8 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
@@ -569,7 +569,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
-| Dispositivo 1 |  |  |  |  |
+| Xiaomi Redmi Note 8 | Consumo bajo y estable (7%) | Consumo estable (~209,1 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Dispositivo 2 |  |  |  |  |
 | Dispositivo 3 |  |  |  |  |
 
