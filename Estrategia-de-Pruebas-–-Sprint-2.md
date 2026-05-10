@@ -242,14 +242,345 @@ Se optimizó el renderizado usando:
 
 ---
 
-### Herramientas utilizadas
+## Perfilamiento por historias de usuario en dispositivos físicos
 
-- Android Studio Profiler
-- CPU Profiler
-- Memory Profiler
-- Network Inspector
-- Logcat
-- Compose UI Test
+Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físicos con el fin de conocer el consumo de recursos de las historias de usuario implementadas.
+
+# Perfilamiento de historias de usuario
+
+## Dispositivos utilizados
+
+| Dispositivo | Android | RAM | Categoría |
+|---|---|---|---|
+| Dispositivo 1 |  |  |  |
+| Dispositivo 2 |  |  |  |
+| Dispositivo 3 |  |  |  |
+
+---
+
+# HU01 - Consultar catálogo de álbumes
+
+## Flujo evaluado
+
+- Apertura del módulo de álbumes
+- Renderizado del listado
+- Scroll sobre la lista de álbumes
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+---
+
+# HU02 - Consultar detalle de álbum
+
+## Flujo evaluado
+
+- Apertura del detalle del álbum
+- Carga de información del álbum
+- Renderizado de tracks y comentarios
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+---
+
+# HU03 - Consultar listado de artistas
+
+## Flujo evaluado
+
+- Apertura del módulo de artistas
+- Renderizado del listado
+- Búsqueda y filtrado de artistas
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+---
+
+# HU04 - Consultar detalle de artista
+
+## Flujo evaluado
+
+- Apertura del detalle del artista
+- Renderizado de álbumes y premios
+- Navegación sobre el detalle
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+---
+
+# HU05 - Consultar listado de coleccionistas
+
+## Flujo evaluado
+
+- Apertura del módulo de coleccionistas
+- Renderizado del listado
+- Scroll sobre la lista
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+---
+
+# HU06 - Consultar detalle de coleccionista
+
+## Flujo evaluado
+
+- Apertura del detalle del coleccionista
+- Renderizado de comentarios y artistas favoritos
+- Navegación sobre el detalle
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+---
+
+# HU07 - Crear álbum
+
+## Flujo evaluado
+
+- Apertura del formulario
+- Registro de información
+- Envío de datos del álbum
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+---
+
+# HU08 - Asociar tracks con un álbum
+
+## Flujo evaluado
+
+- Apertura del formulario de tracks
+- Registro de información del track
+- Asociación del track con el álbum
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+---
+
+# HU09 - Asociar álbum a coleccionista
+
+## Flujo evaluado
+
+- Apertura del formulario de asociación
+- Selección del álbum
+- Asociación del álbum al coleccionista
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+---
+
+# HU10 - Agregar comentarios
+
+## Flujo evaluado
+
+- Apertura del formulario de comentarios
+- Registro del comentario
+- Envío de información
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+---
+
+# HU11 - Consultar bandas
+
+## Flujo evaluado
+
+- Apertura del módulo de bandas
+- Renderizado del listado
+- Búsqueda y filtrado de bandas
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+---
+
+# HU12 - Consultar detalle de bandas
+
+## Flujo evaluado
+
+- Apertura del detalle de la banda
+- Renderizado de músicos y álbumes
+- Navegación sobre el detalle
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+---
+
+# HU13 - Asociar músico a banda
+
+## Flujo evaluado
+
+- Selección de músico
+- Asociación a la banda
+- Actualización visual del detalle
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+---
+
+# HU14 - Crear premios
+
+## Flujo evaluado
+
+- Apertura del formulario
+- Registro de información del premio
+- Envío de información
+
+## Resultados
+
+| Dispositivo | CPU | Memoria | Red | Resultado |
+|---|---|---|---|---|
+| Dispositivo 1 |  |  |  |  |
+| Dispositivo 2 |  |  |  |  |
+| Dispositivo 3 |  |  |  |  |
+
+## Observaciones
+
+- 
+- 
+
+### Herramienta utilizada
+
+Se utilizó Android Studio Profiler para medir CPU, memoria y red durante la ejecución de los flujos principales de la aplicación.
 
 ---
 
