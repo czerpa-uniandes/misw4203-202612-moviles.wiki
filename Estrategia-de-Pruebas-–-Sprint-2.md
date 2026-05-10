@@ -299,8 +299,8 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 ## Observaciones
 
-- 
-- 
+- La carga de tracks y comentarios se realizó correctamente en todos los dispositivos evaluados.
+- En dispositivos de gama baja se observó un leve incremento en el uso de memoria durante el renderizado del detalle del álbum.
 
 ---
 
@@ -345,8 +345,8 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 ## Observaciones
 
-- 
-- 
+- El renderizado de álbumes, premios e integrantes se ejecutó correctamente en todos los dispositivos evaluados.
+- En dispositivos de gama baja se percibió una ligera disminución en la fluidez durante el scroll sobre el detalle del artista.
 
 ---
 
