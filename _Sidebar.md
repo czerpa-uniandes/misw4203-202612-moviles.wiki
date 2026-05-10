@@ -22,7 +22,6 @@
 * [Weekly Semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQA4S1penLH-QZQhHGSLQEBlAVdcCcJo0OekSM0TlI75tDQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=sL9gqX)
 * [Weekly Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQDOKgUfku9ZT7iTwbG-cM16AWcZS4GGfHA7oEt19gyUwig?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=zSEZ2b)
 * [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
-* [Perfilamiento de la App](perfilamiento-de-la-app)
 * [Estrategia de Pruebas](Estrategia-de-Pruebas-–-Sprint-2)
 * [Diseño Arquitectónico del Sistema](Diseño-Arquitectónico-del-Sistema-(Sprint-2))
 
