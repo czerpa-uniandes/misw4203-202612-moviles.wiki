@@ -481,7 +481,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo moderado (26%) | Consumo estable (~204,3 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Xiaomi Redmi 9 | Consumo bajo y estable (21%) | Consumo estable (~234.2 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
+| Xiaomi Redmi 9 | Consumo moderado (21%) | Consumo estable (~234.2 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo moderado (33%) | Consumo estable (~275 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
