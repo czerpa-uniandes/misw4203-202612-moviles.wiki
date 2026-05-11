@@ -254,7 +254,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 |---|---|---|---|
 | Xiaomi Redmi Note 8 | Android 11 (API 30) | 4GB | Gama Media |
 | Xiaomi Redmi 9 | Android 11 (API 30) | 4GB | Gama Media / Baja |
-| Dispositivo 3 |  |  |  |
+| Dispositivo 3 | Android 11 (API 30) | 3GB | Gama Baja |
 
 ---
 
