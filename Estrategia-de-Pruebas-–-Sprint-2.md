@@ -271,13 +271,13 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (4%) | Consumo estable (~235 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 |  |  |  |  |
+| Xiaomi Redmi 9 | Consumo bajo y estable (9%) | Consumo estable (~194.5 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo bajo y estable (6%) | Consumo estable (~285 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
 
 - No se evidenciaron picos críticos de CPU durante el renderizado y la navegación del catálogo.
-- 
+- No se evidencian errores durante la aplicación de las pruebas
 
 ---
 
@@ -294,7 +294,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (5%) | Consumo estable (~231,5 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 |  |  |  |  |
+| Xiaomi Redmi 9 | Consumo bajo y estable (12%) | Consumo estable (~218.5 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo moderado y estable (7%) | Consumo estable (~285 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
@@ -317,13 +317,14 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (5%) | Consumo estable (~231 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 |  |  |  |  |
+| Xiaomi Redmi 9 | Consumo bajo y estable (14%) | Consumo estable (~216.4 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo moderado y estable (7%) | Consumo estable (~280 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
 
 - El filtrado y la búsqueda respondieron correctamente en los tres dispositivos evaluados.
 - En dispositivos de gama baja se observó una ligera disminución de la fluidez durante el scroll rápido.
+- Se evidencia un leve aumento de consumo de CPU en el dispositivo gama media / baja durante el scroll
 
 ---
 
@@ -340,13 +341,14 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (10%) | Consumo estable (~240.5 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 |  |  |  |  |
+| Xiaomi Redmi 9 | Consumo moderado (26%) | Consumo estable (~206.6 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo moderado y estable (13%) | Consumo estable (~315 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
 
 - El renderizado de álbumes, premios e integrantes se ejecutó correctamente en todos los dispositivos evaluados.
 - En dispositivos de gama baja se percibió una ligera disminución en la fluidez durante el scroll sobre el detalle del artista.
+- Se evidencia un consumo moderado de CPU al cargar la información del artista en el dispositivo de gama media / baja
 
 ---
 
@@ -363,7 +365,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (1%) | Consumo estable (~242.9 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 |  |  |  |  |
+| Xiaomi Redmi 9 | Consumo bajo y estable (3%) | Consumo estable (~200.5 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo bajo y estable (3%) | Consumo estable (~285 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
@@ -386,7 +388,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (5%) | Consumo estable (~243.5 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 |  |  |  |  |
+| Xiaomi Redmi 9 | Consumo bajo y estable (7%) | Consumo estable (~196.3 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo moderado y estable (8%) | Consumo estable (~320 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
@@ -409,7 +411,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (2%) | Consumo estable (~199 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 |  |  |  |  |
+| Xiaomi Redmi 9 | Consumo bajo y estable (1%) | Consumo estable (~219.5 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo bajo y estable (4%) | Consumo estable (~245 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
@@ -432,7 +434,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (2%) | Consumo estable (~203,1 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 |  |  |  |  |
+| Xiaomi Redmi 9 | Consumo bajo y estable (1%) | Consumo estable (~212 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo bajo y estable (4%) | Consumo estable (~255 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
@@ -455,13 +457,14 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (1%) | Consumo estable (~216,7 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 |  |  |  |  |
+| Xiaomi Redmi 9 | Consumo bajo y estable (8%) | Consumo estable (~223.4 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo bajo y estable (3%) | Consumo estable (~255 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
 
 - La asociación del álbum al coleccionista se realizó correctamente en todos los dispositivos evaluados.
 - No se presentaron errores durante la selección y envío de información.
+- Se evidencia un leve aumento de CPU del dispositivo media / baja.
 
 ---
 
@@ -478,7 +481,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo moderado (26%) | Consumo estable (~204,3 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 |  |  |  |  |
+| Xiaomi Redmi 9 | Consumo bajo y estable (21%) | Consumo estable (~234.2 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo moderado (33%) | Consumo estable (~275 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
@@ -502,7 +505,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (6%) | Consumo estable (~214,5 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 |  |  |  |  |
+| Xiaomi Redmi 9 | Consumo bajo y estable (12%) | Consumo estable (~222.8 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo moderado y estable (8%) | Consumo estable (~265 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
@@ -525,7 +528,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (7%) | Consumo estable (~219 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 | Consumo moderado y estable (7%) | Consumo estable (~285 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
+| Xiaomi Redmi 9 | Consumo bajo y estable (1%) | Consumo estable (~230.3 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo moderado y estable (10%) | Consumo estable (~293 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
@@ -548,7 +551,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (11%) | Consumo estable (~208,8 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 |  |  |  |  |
+| Xiaomi Redmi 9 | Consumo bajo y estable (2%) | Consumo estable (~218.2 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo moderado y estable (14%) | Consumo estable (~255 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
@@ -571,7 +574,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 | Dispositivo | CPU | Memoria | Red | Resultado |
 |---|---|---|---|---|
 | Xiaomi Redmi Note 8 | Consumo bajo y estable (7%) | Consumo estable (~209,1 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
-| Dispositivo 2 |  |  |  |  |
+| Xiaomi Redmi 9 | Consumo bajo y estable (5%) | Consumo estable (~218.6 MB)  | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 | Samsung A12 | Consumo moderado y estable (10%) | Consumo estable (~250 MB) | Llamadas HTTP ejecutadas correctamente (200) | Ok |
 
 ## Observaciones
