@@ -27,6 +27,7 @@
 
 ### Sprint 3
 
+* [Grafica de velocidad](grafica-de-velocidad-sprint-2)
 
 ## Diseño UX/UI
 * [Prototipo UI/UX](https://stitch.withgoogle.com/preview/15927412771095701021?node-id=5ecf4f5da07944e595042d1ac85547ef)
