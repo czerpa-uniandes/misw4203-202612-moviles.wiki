@@ -31,6 +31,7 @@
 
 * [Weekly Semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQCRZ4GM6LV3SJNhkpGk8V7tAfaK4-Q6EEP6oZvl4AHXFsI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CzeSAx)
 * [Microoptimizaciones Realizadas](Microoptimizaciones-realizadas-(Sprint-3))
+* [Estratefia de Pruebas](Estrategia-de-Pruebas---Strint-3)
 * [Diseño Arquitectónico del Sistema](Diseño-Arquitectónico-del-Sistema-(Sprint-3))
 
 ## Diseño UX/UI
