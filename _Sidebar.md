@@ -27,7 +27,8 @@
 
 ### Sprint 3
 
-* [Grafica de velocidad](grafica-de-velocidad-sprint-2)
+* [Weekly Semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQCRZ4GM6LV3SJNhkpGk8V7tAfaK4-Q6EEP6oZvl4AHXFsI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CzeSAx)
+* [Gráfica de velocidad](grafica-de-velocidad-sprint-2)
 
 ## Diseño UX/UI
 * [Prototipo UI/UX](https://stitch.withgoogle.com/preview/15927412771095701021?node-id=5ecf4f5da07944e595042d1ac85547ef)
