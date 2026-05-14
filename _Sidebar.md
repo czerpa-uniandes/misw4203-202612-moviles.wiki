@@ -25,12 +25,12 @@
 * [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
 * [Estrategia de Pruebas](Estrategia-de-Pruebas-–-Sprint-2)
 * [Diseño Arquitectónico del Sistema](Diseño-Arquitectónico-del-Sistema-(Sprint-2))
+* [Gráfica de velocidad](grafica-de-velocidad-sprint-2)
 
 ### Sprint 3
 
 * [Weekly Semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQCRZ4GM6LV3SJNhkpGk8V7tAfaK4-Q6EEP6oZvl4AHXFsI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CzeSAx)
 * [Microoptimizaciones Realizadas](Microoptimizaciones-realizadas-(Sprint-3))
-* [Gráfica de velocidad](grafica-de-velocidad-sprint-2)
 * [Diseño Arquitectónico del Sistema](Diseño-Arquitectónico-del-Sistema-(Sprint-3))
 
 ## Diseño UX/UI
