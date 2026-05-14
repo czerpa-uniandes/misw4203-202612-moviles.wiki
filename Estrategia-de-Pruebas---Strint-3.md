@@ -185,6 +185,34 @@ La estrategia sigue una pirámide de pruebas:
 | HU18 | Accesibilidad Premios y Coleccionistas | UI + Accessibility Scanner | Legibilidad adecuada |
 | HU19 | Accesibilidad Bandas | UI + Accessibility Scanner | Accesibilidad visual correcta |
 
+# Checklist de aceptación
+
+## Checklist general de validación
+
+| Ítem | Validación | Resultado |
+|--|--|--|
+| CL-01 | La aplicación inicia correctamente sin cierres inesperados | Pendiente |
+| CL-02 | La navegación entre módulos funciona correctamente | Pendiente |
+| CL-03 | No existen pantallas en blanco durante la navegación | Pendiente |
+| CL-04 | Los textos son legibles en todos los módulos evaluados | Pendiente |
+| CL-05 | Los contrastes de color cumplen criterios mínimos de accesibilidad | Pendiente |
+| CL-06 | Los elementos interactivos poseen labels y content descriptions | Pendiente |
+| CL-07 | Accessibility Scanner no reporta errores críticos | Pendiente |
+| CL-08 | Los botones poseen tamaños táctiles adecuados | Pendiente |
+| CL-09 | Las pruebas E2E se ejecutan exitosamente | Pendiente |
+| CL-10 | No existen defectos bloqueantes abiertos | Pendiente |
+
+---
+
+## Checklist por historia de usuario
+
+| HU | Validación | Resultado |
+|--|--|--|
+| HU16 | El módulo Albums es accesible y legible | Pendiente |
+| HU17 | El módulo Artistas presenta labels correctos | Pendiente |
+| HU18 | Premios y Coleccionistas cumplen criterios de accesibilidad | Pendiente |
+| HU19 | El módulo Bandas no presenta errores críticos de accesibilidad | Pendiente |
+
 ---
 
 # Escenarios E2E mínimos requeridos
