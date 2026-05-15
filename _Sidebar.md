@@ -25,6 +25,7 @@
 * [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
 * [Estrategia de Pruebas](Estrategia-de-Pruebas-–-Sprint-2)
 * [Diseño Arquitectónico del Sistema](Diseño-Arquitectónico-del-Sistema-(Sprint-2))
+* [Reflexión de la Estimación de la Iteración 2](Reflexión-de-la-Estimación-de-la-Iteración-2)
 * [Gráfica de velocidad](grafica-de-velocidad-sprint-2)
 
 ### Sprint 3
