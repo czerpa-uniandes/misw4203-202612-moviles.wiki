@@ -223,16 +223,16 @@ La estrategia sigue una pirámide de pruebas:
 
 | Ítem | Validación | Resultado |
 |--|--|--|
-| CL-01 | La aplicación inicia correctamente sin cierres inesperados | Pendiente |
-| CL-02 | La navegación entre módulos funciona correctamente | Pendiente |
-| CL-03 | No existen pantallas en blanco durante la navegación | Pendiente |
-| CL-04 | Los textos son legibles en todos los módulos evaluados | Pendiente |
-| CL-05 | Los contrastes de color cumplen criterios mínimos de accesibilidad | Pendiente |
-| CL-06 | Los elementos interactivos poseen labels y content descriptions | Pendiente |
-| CL-07 | Accessibility Scanner no reporta errores críticos | Pendiente |
-| CL-08 | Los botones poseen tamaños táctiles adecuados | Pendiente |
-| CL-09 | Las pruebas E2E se ejecutan exitosamente | Pendiente |
-| CL-10 | No existen defectos bloqueantes abiertos | Pendiente |
+| CL-01 | La aplicación inicia correctamente sin cierres inesperados | OK |
+| CL-02 | La navegación entre módulos funciona correctamente | OK |
+| CL-03 | No existen pantallas en blanco durante la navegación | OK |
+| CL-04 | Los textos son legibles en todos los módulos evaluados | OK |
+| CL-05 | Los contrastes de color cumplen criterios mínimos de accesibilidad | OK |
+| CL-06 | Los elementos interactivos poseen labels y content descriptions | OK |
+| CL-07 | Accessibility Scanner no reporta errores críticos | OK |
+| CL-08 | Los botones poseen tamaños táctiles adecuados | OK |
+| CL-09 | Las pruebas E2E se ejecutan exitosamente | OK |
+| CL-10 | No existen defectos bloqueantes abiertos | OK |
 
 ---
 
@@ -240,10 +240,10 @@ La estrategia sigue una pirámide de pruebas:
 
 | HU | Validación | Resultado |
 |--|--|--|
-| HU16 | El módulo Albums es accesible y legible | Pendiente |
-| HU17 | El módulo Artistas presenta labels correctos | Pendiente |
-| HU18 | Premios y Coleccionistas cumplen criterios de accesibilidad | Pendiente |
-| HU19 | El módulo Bandas no presenta errores críticos de accesibilidad | Pendiente |
+| HU16 | El módulo Albums es accesible y legible | OK |
+| HU17 | El módulo Artistas presenta labels correctos | OK |
+| HU18 | Premios y Coleccionistas cumplen criterios de accesibilidad | OK |
+| HU19 | El módulo Bandas no presenta errores críticos de accesibilidad | OK |
 
 ---
 
