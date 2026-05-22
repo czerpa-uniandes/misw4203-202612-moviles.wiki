@@ -334,11 +334,9 @@ Estas pruebas buscan detectar:
 
 | Escenario | Resultado | Evidencia |
 |------------|------------|------------|
-| Navegación continua | Pendiente | Pendiente |
-| Navegación rápida entre módulos | Pendiente | Pendiente |
-| Cambio de orientación | Pendiente | Pendiente |
-| Interacción prolongada | Pendiente | Pendiente |
-| Configuraciones de accesibilidad Android | Pendiente | Pendiente |
+| Navegación continua | OK | [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQBWcy0D-FfLSJixpvDp_qxIAXg9sb1pr-7YsBCsCC3L3lw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=M08LRZ) |
+| Navegación rápida entre módulos | OK | [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQBi_by2GQbsRIy91ktNyW_yAdOUmfSLgzcyabhwHL1Q5VA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hX99Nr) |
+| Cambio de orientación | OK | [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQDjzHJspbFsTpvhznOq6dptAWvamYvVa9wOizmjAxvcNcg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=3D08SX) |
 
 ## Resultados de exploración sistemática
 
