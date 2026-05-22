@@ -159,11 +159,11 @@ Los resultados serán documentados en el repositorio mediante capturas de pantal
 
 | HU | Módulo | Hallazgos encontrados | Hallazgos corregidos | Estado |
 |----|---------|---------|---------|---------|
-| HU16 | Albums | Pendiente | Pendiente | Pendiente |
-| HU17 | Artistas | Pendiente | Pendiente | Pendiente |
-| HU18 | Premios | Pendiente | Pendiente | Pendiente |
-| HU18 | Coleccionistas | Pendiente | Pendiente | Pendiente |
-| HU19 | Bandas | Pendiente | Pendiente | Pendiente |
+| HU16 | Albums | [Resultado Albums](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgAuW407lJ4AT71sM0gVNQcVAXPiD3RuCpTr0srnMikQqCs?e=Kj6I1F) | 100% | Completado |
+| HU17 | Artistas | [Resultado Artistas](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgDwkW8YCmHATrKStAPT1HAZAUFqNV4Bos7REAZEQfLYQHI?e=GDz5aa) | 100% | Completado |
+| HU18 | Premios | [Resultado Premios](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgAAIxhuISq6TLw5WEOmJOXoARng3Ae8kp9PZzBtQicm9bE?e=G2usPi)  | 100% | Completado |
+| HU18 | Coleccionistas | [Resultado Coleccionistas](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgBa12ZVN2ydTIgDXIqINBIYAQPv90nZYghtVBqxmIJaazw?e=feiQuE)  | 100% | Completado |
+| HU19 | Bandas | [Resultado Bandas](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgBb_TQEmkEIRbWHkiH1k-lfATtUs81Ed8FicB3m2JV5-DI?e=XRfTFJ)  | 100% | Completado |
 
 ## Detalle de hallazgos
 
@@ -372,20 +372,20 @@ Estas pruebas buscan detectar:
 
 Historia | Estado perfilamiento | Evidencia
 -- | -- | --
-HU01 | Completado | Pendiente anexar
-HU02 | Completado | Pendiente anexar
-HU03 | Completado | Pendiente anexar
-HU04 | Completado | Pendiente anexar
-HU05 | Completado | Pendiente anexar
-HU06 | Completado | Pendiente anexar
-HU07 | Completado | Pendiente anexar
-HU08 | Completado | Pendiente anexar
-HU09 | Completado | Pendiente anexar
-HU10 | Completado | Pendiente anexar
-HU11 | Completado | Pendiente anexar
-HU12 | Completado | Pendiente anexar
-HU13 | Completado | Pendiente anexar
-HU14 | Completado | Pendiente anexar
+HU01 | Completado | [Evidencia HU01](#hu01---consultar-cat%C3%A1logo-de-%C3%A1lbumes)
+HU02 | Completado | [Evidencia HU02](#hu02---consultar-detalle-de-%C3%A1lbum)
+HU03 | Completado | [Evidencia HU03](#hu03---consultar-listado-de-artistas)
+HU04 | Completado | [Evidencia HU04](#hu04---consultar-detalle-de-artista)
+HU05 | Completado | [Evidencia HU05](#hu05---consultar-listado-de-coleccionistas)
+HU06 | Completado | [Evidencia HU06](#hu06---consultar-detalle-de-coleccionista)
+HU07 | Completado | [Evidencia HU07](#hu07---crear-%C3%A1lbum)
+HU08 | Completado | [Evidencia HU08](#hu08---asociar-tracks-con-un-%C3%A1lbum)
+HU09 | Completado | [Evidencia HU09](#hu09---asociar-%C3%A1lbum-a-coleccionista)
+HU10 | Completado | [Evidencia HU10](#hu10---agregar-comentarios)
+HU11 | Completado | [Evidencia HU11](#hu11---consultar-bandas)
+HU12 | Completado | [Evidencia HU12](#hu12---consultar-detalle-de-bandas)
+HU13 | Completado | [Evidencia HU13](#hu13---asociar-m%C3%BAsico-a-banda)
+HU14 | Completado | [Evidencia HU14](#hu14---crear-premios)
 
 ---
 
