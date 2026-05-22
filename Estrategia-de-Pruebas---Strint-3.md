@@ -336,8 +336,8 @@ Estas pruebas buscan detectar:
 | Suite | Casos ejecutados | Casos exitosos | Casos fallidos | Evidencia |
 |---------|---------|---------|---------|---------|
 | Sprint 1 | 100% | 100% | 0 | [Evidencia](https://github.com/czerpa-uniandes/misw4203-202612-moviles/tree/main/evidencias/pruebas/androidTest-results) |
-| Sprint 2 | 100% | 100% | 0 | Evidencia](https://github.com/czerpa-uniandes/misw4203-202612-moviles/tree/main/evidencias/pruebas/androidTest-results) |
-| Sprint 3 | 100% | 100% | 0 | Evidencia](https://github.com/czerpa-uniandes/misw4203-202612-moviles/tree/main/evidencias/pruebas/androidTest-results) |
+| Sprint 2 | 100% | 100% | 0 | [Evidencia](https://github.com/czerpa-uniandes/misw4203-202612-moviles/tree/main/evidencias/pruebas/androidTest-results) |
+| Sprint 3 | 100% | 100% | 0 | [Evidencia](https://github.com/czerpa-uniandes/misw4203-202612-moviles/tree/main/evidencias/pruebas/androidTest-results) |
 
 ## Resultados pruebas de reconocimiento
 
