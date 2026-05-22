@@ -370,22 +370,22 @@ Estas pruebas buscan detectar:
 
 ## Resultados de perfilamiento
 
-| Historia | CPU | Memoria | Red | Evidencia |
-|---------|---------|---------|---------|---------|
-| HU01 | Documentado | Documentado | Documentado | Pendiente |
-| HU02 | Documentado | Documentado | Documentado | Pendiente |
-| HU03 | Documentado | Documentado | Documentado | Pendiente |
-| HU04 | Documentado | Documentado | Documentado | Pendiente |
-| HU05 | Documentado | Documentado | Documentado | Pendiente |
-| HU06 | Documentado | Documentado | Documentado | Pendiente |
-| HU07 | Documentado | Documentado | Documentado | Pendiente |
-| HU08 | Documentado | Documentado | Documentado | Pendiente |
-| HU09 | Documentado | Documentado | Documentado | Pendiente |
-| HU10 | Documentado | Documentado | Documentado | Pendiente |
-| HU11 | Documentado | Documentado | Documentado | Pendiente |
-| HU12 | Documentado | Documentado | Documentado | Pendiente |
-| HU13 | Documentado | Documentado | Documentado | Pendiente |
-| HU14 | Documentado | Documentado | Documentado | Pendiente |
+Historia | Estado perfilamiento | Evidencia
+-- | -- | --
+HU01 | Completado | Pendiente anexar
+HU02 | Completado | Pendiente anexar
+HU03 | Completado | Pendiente anexar
+HU04 | Completado | Pendiente anexar
+HU05 | Completado | Pendiente anexar
+HU06 | Completado | Pendiente anexar
+HU07 | Completado | Pendiente anexar
+HU08 | Completado | Pendiente anexar
+HU09 | Completado | Pendiente anexar
+HU10 | Completado | Pendiente anexar
+HU11 | Completado | Pendiente anexar
+HU12 | Completado | Pendiente anexar
+HU13 | Completado | Pendiente anexar
+HU14 | Completado | Pendiente anexar
 
 ---
 
