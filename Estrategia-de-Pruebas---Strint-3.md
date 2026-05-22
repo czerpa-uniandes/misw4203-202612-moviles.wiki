@@ -326,9 +326,9 @@ Estas pruebas buscan detectar:
 
 | Suite | Casos ejecutados | Casos exitosos | Casos fallidos | Evidencia |
 |---------|---------|---------|---------|---------|
-| Sprint 1 | 100% | 100% | 0 | [Evidencia](https://github.com/czerpa-uniandes/misw4203-202612-moviles/tree/main/evidencias/pruebas/androidTest-results) |
-| Sprint 2 | 100% | 100% | 0 | [Evidencia](https://github.com/czerpa-uniandes/misw4203-202612-moviles/tree/main/evidencias/pruebas/androidTest-results) |
-| Sprint 3 | 100% | 100% | 0 | [Evidencia](https://github.com/czerpa-uniandes/misw4203-202612-moviles/tree/main/evidencias/pruebas/androidTest-results) |
+| Sprint 1 | 12 | 100% | 0 | [Evidencia](https://github.com/czerpa-uniandes/misw4203-202612-moviles/tree/main/evidencias/pruebas/androidTest-results) |
+| Sprint 2 | 23 | 100% | 0 | [Evidencia](https://github.com/czerpa-uniandes/misw4203-202612-moviles/tree/main/evidencias/pruebas/androidTest-results) |
+| Sprint 3 | 27 | 100% | 0 | [Evidencia](https://github.com/czerpa-uniandes/misw4203-202612-moviles/tree/main/evidencias/pruebas/androidTest-results) |
 
 ## Resultados pruebas de reconocimiento
 
@@ -382,9 +382,9 @@ HU14 | Completado | [Evidencia HU14](#hu14---crear-premios)
 
 | Tipo | Cantidad |
 |--|--:|
-| Unitarias | 79 |
-| E2E | 23 |
-| Total | 102 |
+| Unitarias | 107 |
+| E2E | 27 |
+| Total | 134 |
 
 ---
 
@@ -684,7 +684,7 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 
 - La asociación del álbum al coleccionista se realizó correctamente en todos los dispositivos evaluados.
 - No se presentaron errores durante la selección y envío de información.
-- Se evidencia un leve aumento de CPU del dispositivo media / baja.
+- Se evidencia un leve aumento de CPU del dispositivo media/baja.
 
 ---
 
