@@ -838,8 +838,8 @@ Con el fin de mejorar la experiencia de uso para todos los usuarios y atender la
 
 | Evidencia | Estado |
 |------------|------------|
-| Capturas de Accessibility Scanner | Pendiente |
-| Evidencia de correcciones realizadas | Pendiente |
+| Capturas de Accessibility Scanner | OK |
+| Evidencia de correcciones realizadas | OK |
 | Comparativo antes/después | Pendiente |
 
 # Conclusión
