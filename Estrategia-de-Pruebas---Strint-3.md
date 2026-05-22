@@ -149,6 +149,38 @@ Los principales hallazgos encontrados en los reportes corresponden a:
 | Navegación accesible | Validación de navegación correcta con lectores de pantalla |
 | Jerarquía visual | Validación de orden lógico de contenido |
 
+# Resultados de revisión de accesibilidad
+
+La validación de accesibilidad será ejecutada mediante Accessibility Scanner de Google sobre todos los módulos intervenidos durante el Sprint 3.
+
+Los resultados serán documentados en el repositorio mediante capturas de pantalla, reporte de hallazgos y evidencia de las correcciones aplicadas.
+
+## Resumen de hallazgos
+
+| HU | Módulo | Hallazgos encontrados | Hallazgos corregidos | Estado |
+|----|---------|---------|---------|---------|
+| HU16 | Albums | Pendiente | Pendiente | Pendiente |
+| HU17 | Artistas | Pendiente | Pendiente | Pendiente |
+| HU18 | Premios | Pendiente | Pendiente | Pendiente |
+| HU18 | Coleccionistas | Pendiente | Pendiente | Pendiente |
+| HU19 | Bandas | Pendiente | Pendiente | Pendiente |
+
+## Detalle de hallazgos
+
+| ID | Historia | Hallazgo Accessibility Scanner | Corrección aplicada | Evidencia | Estado |
+|----|----------|----------|----------|----------|----------|
+| ACC-01 | HU16 | Pendiente | Pendiente | Pendiente | Pendiente |
+| ACC-02 | HU17 | Pendiente | Pendiente | Pendiente | Pendiente |
+| ACC-03 | HU18 | Pendiente | Pendiente | Pendiente | Pendiente |
+| ACC-04 | HU19 | Pendiente | Pendiente | Pendiente | Pendiente |
+
+## Evidencias requeridas
+
+- Captura del reporte generado por Accessibility Scanner.
+- Captura antes de la corrección.
+- Captura después de la corrección.
+- Referencia al commit donde se realizó el ajuste.
+
 ---
 
 # Módulos evaluados
@@ -299,11 +331,61 @@ Estas pruebas buscan detectar:
 
 # Evidencias mínimas a publicar
 
-* Resultados de Gradle test.
-* Resultados connectedAndroidTest.
-* Capturas de Accessibility Scanner.
-* Evidencias E2E.
-* Registro de issues encontrados.
+## Resultados E2E
+
+| Suite | Casos ejecutados | Casos exitosos | Casos fallidos | Evidencia |
+|---------|---------|---------|---------|---------|
+| Sprint 1 | Pendiente | Pendiente | Pendiente | Pendiente |
+| Sprint 2 | Pendiente | Pendiente | Pendiente | Pendiente |
+| Sprint 3 | Pendiente | Pendiente | Pendiente | Pendiente |
+
+## Resultados pruebas de reconocimiento
+
+| Escenario | Resultado | Evidencia |
+|------------|------------|------------|
+| Navegación continua | Pendiente | Pendiente |
+| Navegación rápida entre módulos | Pendiente | Pendiente |
+| Cambio de orientación | Pendiente | Pendiente |
+| Interacción prolongada | Pendiente | Pendiente |
+| Configuraciones de accesibilidad Android | Pendiente | Pendiente |
+
+## Resultados de exploración sistemática
+
+| Área evaluada | Resultado | Evidencia |
+|---------|---------|---------|
+| Albums | Pendiente | Pendiente |
+| Artistas | Pendiente | Pendiente |
+| Coleccionistas | Pendiente | Pendiente |
+| Premios | Pendiente | Pendiente |
+| Bandas | Pendiente | Pendiente |
+
+## Resultados de accesibilidad
+
+| Historia | Resultado Scanner | Evidencia |
+|---------|---------|---------|
+| HU16 | Pendiente | Pendiente |
+| HU17 | Pendiente | Pendiente |
+| HU18 | Pendiente | Pendiente |
+| HU19 | Pendiente | Pendiente |
+
+## Resultados de perfilamiento
+
+| Historia | CPU | Memoria | Red | Evidencia |
+|---------|---------|---------|---------|---------|
+| HU01 | Documentado | Documentado | Documentado | Pendiente |
+| HU02 | Documentado | Documentado | Documentado | Pendiente |
+| HU03 | Documentado | Documentado | Documentado | Pendiente |
+| HU04 | Documentado | Documentado | Documentado | Pendiente |
+| HU05 | Documentado | Documentado | Documentado | Pendiente |
+| HU06 | Documentado | Documentado | Documentado | Pendiente |
+| HU07 | Documentado | Documentado | Documentado | Pendiente |
+| HU08 | Documentado | Documentado | Documentado | Pendiente |
+| HU09 | Documentado | Documentado | Documentado | Pendiente |
+| HU10 | Documentado | Documentado | Documentado | Pendiente |
+| HU11 | Documentado | Documentado | Documentado | Pendiente |
+| HU12 | Documentado | Documentado | Documentado | Pendiente |
+| HU13 | Documentado | Documentado | Documentado | Pendiente |
+| HU14 | Documentado | Documentado | Documentado | Pendiente |
 
 ---
 
@@ -736,6 +818,29 @@ Se realizó perfilamiento de desempeño sobre tres dispositivos móviles físico
 Se utilizó Android Studio Profiler para medir CPU, memoria y red durante la ejecución de los flujos principales de la aplicación.
 
 ---
+
+# Buenas prácticas de accesibilidad implementadas
+
+Con el fin de mejorar la experiencia de uso para todos los usuarios y atender las recomendaciones identificadas mediante Accessibility Scanner, se adoptan las siguientes prácticas de accesibilidad:
+
+| Categoría | Práctica |
+|------------|------------|
+| Contraste | Uso de combinaciones de colores con contraste suficiente entre texto y fondo |
+| Semántica | Uso de contentDescription en elementos interactivos |
+| Navegación | Navegación consistente entre pantallas y componentes |
+| Legibilidad | Uso de tamaños de texto adecuados |
+| Targets táctiles | Componentes interactivos con tamaño mínimo recomendado |
+| Etiquetado | Eliminación de labels ambiguos o duplicados |
+| Jerarquía visual | Organización lógica de información y componentes |
+| Validación continua | Revisión periódica mediante Accessibility Scanner |
+
+## Evidencias
+
+| Evidencia | Estado |
+|------------|------------|
+| Capturas de Accessibility Scanner | Pendiente |
+| Evidencia de correcciones realizadas | Pendiente |
+| Comparativo antes/después | Pendiente |
 
 # Conclusión
 
