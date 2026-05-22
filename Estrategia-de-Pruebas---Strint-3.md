@@ -165,15 +165,6 @@ Los resultados serán documentados en el repositorio mediante capturas de pantal
 | HU18 | Coleccionistas | [Resultado Coleccionistas](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgBa12ZVN2ydTIgDXIqINBIYAQPv90nZYghtVBqxmIJaazw?e=feiQuE)  | 100% | Completado |
 | HU19 | Bandas | [Resultado Bandas](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgBb_TQEmkEIRbWHkiH1k-lfATtUs81Ed8FicB3m2JV5-DI?e=XRfTFJ)  | 100% | Completado |
 
-## Detalle de hallazgos
-
-| ID | Historia | Hallazgo Accessibility Scanner | Corrección aplicada | Evidencia | Estado |
-|----|----------|----------|----------|----------|----------|
-| ACC-01 | HU16 | Pendiente | Pendiente | Pendiente | Pendiente |
-| ACC-02 | HU17 | Pendiente | Pendiente | Pendiente | Pendiente |
-| ACC-03 | HU18 | Pendiente | Pendiente | Pendiente | Pendiente |
-| ACC-04 | HU19 | Pendiente | Pendiente | Pendiente | Pendiente |
-
 ## Evidencias requeridas
 
 - Captura del reporte generado por Accessibility Scanner.
