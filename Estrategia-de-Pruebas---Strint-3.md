@@ -338,16 +338,6 @@ Estas pruebas buscan detectar:
 | Navegación rápida entre módulos | OK | [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQBi_by2GQbsRIy91ktNyW_yAdOUmfSLgzcyabhwHL1Q5VA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hX99Nr) |
 | Cambio de orientación | OK | [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IQDjzHJspbFsTpvhznOq6dptAWvamYvVa9wOizmjAxvcNcg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=3D08SX) |
 
-## Resultados de exploración sistemática
-
-| Área evaluada | Resultado | Evidencia |
-|---------|---------|---------|
-| Albums | Pendiente | Pendiente |
-| Artistas | Pendiente | Pendiente |
-| Coleccionistas | Pendiente | Pendiente |
-| Premios | Pendiente | Pendiente |
-| Bandas | Pendiente | Pendiente |
-
 ## Resultados de accesibilidad
 
 | Historia | Resultado Scanner | Evidencia |
