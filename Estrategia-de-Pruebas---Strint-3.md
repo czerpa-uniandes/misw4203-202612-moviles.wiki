@@ -340,7 +340,7 @@ Estas pruebas buscan detectar:
 
 ## Resultados de accesibilidad
 
-| Historia | Resultado Scanner | Evidencia |
+| Historia | Resultado Scanner | Evidencia de Cambios |
 |---------|---------|---------|
 | HU16 | Pendiente | Pendiente |
 | HU17 | Pendiente | Pendiente |
