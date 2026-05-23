@@ -102,9 +102,13 @@ Uso de textos y descripciones idénticas en componentes dinámicos como ratings,
 
 Se implementaron descripciones semánticas contextuales utilizando APIs de Semantics de Jetpack Compose, incluyendo:
 
-* contentDescription
-* stateDescription
-* mergeDescendants
+```
+
+contentDescription
+stateDescription
+mergeDescendants
+
+```
 
 ### Resultado:
 
