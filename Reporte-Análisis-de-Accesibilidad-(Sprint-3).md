@@ -26,11 +26,11 @@ Debido al volumen de evidencias generadas durante el proceso de validación de a
 
 ### 4.1.	Problemas de contraste
 
-**Descripción General:**
+### Descripción General:
 
 Se identificaron múltiples componentes con contraste insuficiente en diferentes módulos de la aplicación.
 
-**Módulos afectados:**
+### Módulos afectados:
 
 * Álbumes
 * Artistas
@@ -38,36 +38,41 @@ Se identificaron múltiples componentes con contraste insuficiente en diferentes
 * Coleccionistas
 * Premios
 
-**Evidencias:**
+### Evidencias:
 
 <img width="300" height="700" alt="image" src="https://github.com/user-attachments/assets/d0a53026-631b-484b-a3c6-559c61e6455b" />
 
 **Figura 1. Problema de contraste detectado mediante Android Accessibility Scanner.**
 
-**Causa Técnica:**
+### Causa Técnica:
 
 Uso de colores predeterminados con bajo contraste en componentes secundarios y estados deshabilitados.
 Se identificó el uso de colores predeterminados como:
 
-`Color.Gray`
+```
 
-`Color.LightGray`
+Color.Gray
+Color.LightGray
 
-**Solución:**
+```
+
+### Solución:
 
 Se implementaron colores con mayor nivel de contraste para placeholders, textos secundarios, botones deshabilitados y componentes de navegación.
 
-**Resultado:**
+### Resultado:
 
 Se mejoró el cumplimiento de las recomendaciones WCAG 2.1 AA aumentando el contraste visual de elementos secundarios, placeholders y estados deshabilitados.
 
+***
+
 ### 4.2. Problemas de semántica accesible
 
-**Descripción general:**
+### Descripción general:
 
 Se identificaron múltiples componentes con descripciones repetidas o ambiguas en listas dinámicas y elementos de navegación.
 
-**Módulos Afectados:**
+### Módulos Afectados:
 
 * Artistas
 * Coleccionistas
@@ -75,7 +80,7 @@ Se identificaron múltiples componentes con descripciones repetidas o ambiguas e
 * Álbumes
 * Bandas
 
-**Componentes Afectados:**
+### Componentes Afectados:
 
 * Botones de navegación
 * Listas dinámicas
@@ -83,17 +88,17 @@ Se identificaron múltiples componentes con descripciones repetidas o ambiguas e
 * Formularios y placeholders
 * Componentes de navegación inferior
 
-**Evidencias:**
+### Evidencias:
 
 <img width="300" height="700" alt="image" src="https://github.com/user-attachments/assets/efdf5dc4-82f4-4f3a-b08b-856bb12607fe" />
 
 **Figura 2. Problemas de semántica accesible en listas dinámicas.**
 
-**Causa técnica:**
+### Causa técnica:
 
 Uso de textos y descripciones idénticas en componentes dinámicos como ratings, premios y botones de navegación.
 
-**Solución:**
+### Solución:
 
 Se implementaron descripciones semánticas contextuales utilizando APIs de Semantics de Jetpack Compose, incluyendo:
 
@@ -101,9 +106,11 @@ Se implementaron descripciones semánticas contextuales utilizando APIs de Seman
 * stateDescription
 * mergeDescendants
 
-**Resultado:**
+### Resultado:
 
 Los componentes dinámicos ahora poseen contexto accesible único, mejorando la interpretación de herramientas de accesibilidad Android.
+
+***
 
 ## Conclusiones
 
