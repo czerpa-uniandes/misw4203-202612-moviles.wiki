@@ -35,6 +35,7 @@
 * [Microoptimizaciones Realizadas](Microoptimizaciones-realizadas-(Sprint-3))
 * [Estrategia de Pruebas](Estrategia-de-Pruebas---Strint-3)
 * [Diseño Arquitectónico del Sistema](Diseño-Arquitectónico-del-Sistema-(Sprint-3))
+* [Reporte Análisis De Accesibilidad](Reporte-Análisis-de-Accesibilidad-(Sprint-3))
 
 ## Diseño UX/UI
 * [Prototipo UI/UX](https://stitch.withgoogle.com/preview/15927412771095701021?node-id=5ecf4f5da07944e595042d1ac85547ef)
