@@ -342,10 +342,10 @@ Estas pruebas buscan detectar:
 
 | Historia | Resultado Scanner | Evidencia de Cambios |
 |---------|---------|---------|
-| HU16 | Pendiente | Pendiente |
-| HU17 | Pendiente | Pendiente |
-| HU18 | Pendiente | Pendiente |
-| HU19 | Pendiente | Pendiente |
+| HU16 | [Resultado HU16](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgAv9ggfYTJgT7uD2Ik72LPWAaPF3BM8xURBupL9Bmiq0pU?e=sidPl4)| [PR HU16](https://github.com/czerpa-uniandes/misw4203-202612-moviles/pull/58)|
+| HU17 | [Resultado HU17](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgAPxvYTTNR3RLJddePxDAE2Acq3RwwcnwguTFPJPUzNrJg?e=8w7tpC) | [PR HU17](https://github.com/czerpa-uniandes/misw4203-202612-moviles/pull/60) |
+| HU18 | [Resultado HU18 Coleccionistas](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgB_4KVSnIXIQLgvy6PB3jaBAaziEPJ5MJo3nbMRkrmmA7E?e=fZEfYs) [Resultado HU18 Premios](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgBKbYecrnogRL3PCu42RneGARZxzw3LlQSli8ZYBhd_CYk?e=rOlxKa) | [PR HU18](https://github.com/czerpa-uniandes/misw4203-202612-moviles/pull/59)|
+| HU19 | [Resultado HU19](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgDXAl2htDrJSZ7mBMI8E4quAY23ctHw9afaZRzakFFmn8o?e=9woeUM) | [PR HU19](https://github.com/czerpa-uniandes/misw4203-202612-moviles/pull/57)|
 
 ## Resultados de perfilamiento
 
@@ -819,7 +819,7 @@ Con el fin de mejorar la experiencia de uso para todos los usuarios y atender la
 |------------|------------|
 | Capturas de Accessibility Scanner | OK |
 | Evidencia de correcciones realizadas | OK |
-| Comparativo antes/después | Pendiente |
+| Comparativo antes/después | OK |
 
 # Conclusión
 
