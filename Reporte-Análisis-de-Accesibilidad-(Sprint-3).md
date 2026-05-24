@@ -20,7 +20,7 @@ Se realizó un análisis de accesibilidad sobre la aplicación VinilosApp utiliz
 | HU18 | Coleccionistas | • Detalle del coleccionista<br>• Mostrar todos los coleccionistas | [Resultado Coleccionistas](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgBa12ZVN2ydTIgDXIqINBIYAQPv90nZYghtVBqxmIJaazw?e=feiQuE) | [Resultado Corregido Coleccionistas](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgB_4KVSnIXIQLgvy6PB3jaBAaziEPJ5MJo3nbMRkrmmA7E?e=fZEfYs) | Completado |
 | HU19 | Bandas | • Detalle de la banda<br>• Mostrar todas las bandas | [Resultado Bandas](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgBb_TQEmkEIRbWHkiH1k-lfATtUs81Ed8FicB3m2JV5-DI?e=XRfTFJ) | [Resultado Corregido Bandas](https://uniandes-my.sharepoint.com/:f:/g/personal/js_rodriguezm1234568_uniandes_edu_co/IgDXAl2htDrJSZ7mBMI8E4quAY23ctHw9afaZRzakFFmn8o?e=9woeUM) | Completado |
 
-Debido al volumen de evidencias generadas durante el proceso de validación de accesibilidad, se consolidó un repositorio externo con las capturas obtenidas mediante Android Accessibility Scanner y las validaciones posteriores a las correcciones implementadas.
+> Debido al volumen de evidencias generadas durante el proceso de validación de accesibilidad, se consolidó un repositorio externo con las capturas obtenidas mediante Android Accessibility Scanner y las validaciones posteriores a las correcciones implementadas.
 
 ## 4. Hallazgos agrupados por tipo
 
